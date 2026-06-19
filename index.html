@@ -1,0 +1,1495 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tuấn Dũng - Sofa Cao Cấp | Giá Gốc Tại Xưởng</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --primary: #5c4033;
+        --primary-dark: #372219;
+        --primary-light: #8b5a2b;
+        --accent: #d4af37;
+        --bg-light: #fdfbf7;
+        --bg-soft: #f7f2ea;
+        --text-dark: #221d19;
+        --text-muted: #6e655f;
+        --white: #ffffff;
+        --shadow: 0 20px 50px rgba(52, 34, 25, 0.12);
+        --shadow-soft: 0 12px 30px rgba(52, 34, 25, 0.08);
+        --font: "Plus Jakarta Sans", sans-serif;
+        --transition: all 0.28s ease;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: var(--font);
+        scroll-behavior: smooth;
+      }
+
+      html {
+        scroll-padding-top: 96px;
+      }
+
+      body {
+        background:
+          radial-gradient(
+            circle at top left,
+            rgba(212, 175, 55, 0.12),
+            transparent 28%
+          ),
+          radial-gradient(
+            circle at bottom right,
+            rgba(92, 64, 51, 0.08),
+            transparent 32%
+          ),
+          var(--bg-light);
+        color: var(--text-dark);
+        overflow-x: hidden;
+        line-height: 1.7;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+        background-size: 52px 52px;
+        pointer-events: none;
+        opacity: 0.18;
+        z-index: -1;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .container {
+        width: min(1180px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .section {
+        padding: 88px 0;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(92, 64, 51, 0.1);
+        color: var(--primary);
+        padding: 8px 16px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 14px;
+      }
+
+      .badge::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: var(--accent);
+        box-shadow: 0 0 0 6px rgba(212, 175, 55, 0.12);
+      }
+
+      .heading {
+        font-size: clamp(30px, 3vw, 44px);
+        line-height: 1.15;
+        font-weight: 800;
+        color: var(--primary-dark);
+        margin-bottom: 18px;
+        letter-spacing: -0.02em;
+      }
+
+      .subheading {
+        font-size: 16px;
+        color: var(--text-muted);
+        max-width: 720px;
+        margin: 0 auto 48px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 24px;
+        border-radius: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: var(--transition);
+        cursor: pointer;
+        font-size: 15px;
+        border: 1px solid transparent;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .btn-primary {
+        background: linear-gradient(
+          135deg,
+          var(--primary),
+          var(--primary-light)
+        );
+        color: var(--white);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 36px rgba(92, 64, 51, 0.22);
+      }
+
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.14);
+        color: var(--white);
+        border-color: rgba(255, 255, 255, 0.35);
+        backdrop-filter: blur(10px);
+      }
+
+      .btn-secondary:hover {
+        background: var(--white);
+        color: var(--primary);
+        transform: translateY(-2px);
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        padding: 18px 0;
+        transition: var(--transition);
+        background: transparent;
+      }
+
+      header.sticky {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(14px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        padding: 12px 0;
+      }
+
+      .nav-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 20px;
+        font-weight: 800;
+        color: var(--primary-dark);
+        text-decoration: none;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+      }
+
+      .logo span {
+        color: var(--accent);
+      }
+
+      .nav-menu {
+        display: flex;
+        list-style: none;
+        gap: 28px;
+        align-items: center;
+      }
+
+      .nav-link {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 15px;
+        transition: var(--transition);
+      }
+
+      .nav-link:hover {
+        color: var(--primary-light);
+      }
+
+      .menu-toggle {
+        display: none;
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: var(--primary);
+        cursor: pointer;
+        background: rgba(92, 64, 51, 0.08);
+      }
+
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        color: var(--white);
+        padding: 120px 0 56px;
+        position: relative;
+        overflow: hidden;
+        background:
+          linear-gradient(
+            135deg,
+            rgba(34, 20, 11, 0.76),
+            rgba(92, 64, 51, 0.42)
+          ),
+          url("Picture/1780642775807_2077238621234645374_2077238621234645374_3f918ee34544791c2c153cbc0b02bff1.jpg")
+            center center/cover no-repeat;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -20% -22% auto;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(212, 175, 55, 0.24),
+          transparent 66%
+        );
+        filter: blur(12px);
+        pointer-events: none;
+      }
+
+      .hero-content {
+        max-width: 820px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero-kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: rgba(24, 16, 10, 0.46);
+        backdrop-filter: blur(10px);
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        margin-bottom: 22px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+      }
+
+      .hero-kicker i {
+        color: var(--accent);
+      }
+
+      .hero h1 {
+        font-size: clamp(40px, 5vw, 72px);
+        line-height: 1.05;
+        letter-spacing: -0.04em;
+        margin-bottom: 20px;
+        text-wrap: balance;
+      }
+
+      .hero p {
+        font-size: clamp(16px, 1.6vw, 20px);
+        max-width: 700px;
+        color: rgba(255, 255, 255, 0.9);
+        margin-bottom: 34px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 34px;
+      }
+
+      .stat-card {
+        padding: 18px 18px 20px;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        backdrop-filter: blur(10px);
+      }
+
+      .stat-card strong {
+        display: block;
+        font-size: 24px;
+        line-height: 1.1;
+        margin-bottom: 4px;
+      }
+
+      .stat-card span {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.84);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 44px;
+        align-items: center;
+      }
+
+      .about-visual {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .about-visual img {
+        width: 100%;
+        height: 100%;
+        min-height: 220px;
+        object-fit: cover;
+        border-radius: 22px;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .about-visual img:first-child {
+        grid-column: 1 / -1;
+        min-height: 320px;
+      }
+
+      .about-text h2 {
+        font-size: clamp(30px, 3vw, 40px);
+        line-height: 1.12;
+        color: var(--primary-dark);
+        margin-bottom: 18px;
+      }
+
+      .about-text p {
+        color: var(--text-muted);
+        margin-bottom: 18px;
+        font-size: 16px;
+      }
+
+      .feature-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin: 26px 0 30px;
+      }
+
+      .feature-item {
+        padding: 16px 16px 16px 18px;
+        border-radius: 18px;
+        background: var(--white);
+        box-shadow: var(--shadow-soft);
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+      }
+
+      .feature-item i {
+        color: var(--accent);
+        font-size: 18px;
+        margin-top: 3px;
+      }
+
+      .feature-item strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .feature-item span {
+        color: var(--text-muted);
+        font-size: 14px;
+      }
+
+      .advantages-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 42px;
+      }
+
+      .adv-card {
+        background: rgba(255, 255, 255, 0.78);
+        backdrop-filter: blur(8px);
+        padding: 26px;
+        border-radius: 24px;
+        box-shadow: var(--shadow-soft);
+        border: 1px solid rgba(92, 64, 51, 0.08);
+        transition: var(--transition);
+      }
+
+      .adv-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+      }
+
+      .adv-card i {
+        width: 52px;
+        height: 52px;
+        border-radius: 16px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(212, 175, 55, 0.12);
+        color: var(--primary);
+        font-size: 22px;
+        margin-bottom: 14px;
+      }
+
+      .adv-card h3 {
+        margin-bottom: 10px;
+        font-size: 19px;
+      }
+
+      .adv-card p {
+        color: var(--text-muted);
+        font-size: 14px;
+      }
+
+      .categories {
+        background:
+          linear-gradient(
+            180deg,
+            rgba(247, 242, 234, 0.95),
+            rgba(251, 248, 243, 0.95)
+          ),
+          var(--bg-soft);
+      }
+
+      .category-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+
+      .category-card {
+        position: relative;
+        height: 360px;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: var(--shadow-soft);
+        isolation: isolate;
+        background: #ddd;
+      }
+
+      .category-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.45s ease;
+      }
+
+      .category-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.06),
+          rgba(0, 0, 0, 0.62)
+        );
+        z-index: 1;
+      }
+
+      .category-overlay {
+        position: absolute;
+        inset: auto 0 0 0;
+        padding: 24px;
+        color: var(--white);
+        z-index: 2;
+      }
+
+      .category-overlay h3 {
+        font-size: 20px;
+        margin-bottom: 6px;
+      }
+
+      .category-overlay p {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.84);
+      }
+
+      .category-card:hover img {
+        transform: scale(1.06);
+      }
+
+      .promo-banner {
+        position: relative;
+        overflow: hidden;
+        color: var(--white);
+        text-align: center;
+        padding: 96px 0;
+        background:
+          linear-gradient(
+            135deg,
+            rgba(52, 34, 25, 0.9),
+            rgba(92, 64, 51, 0.84)
+          ),
+          url("Picture/z7903441846511_4b7443291808ab9db1b2cda9c07bb5fc.jpg")
+            center center/cover no-repeat;
+      }
+
+      .promo-banner::before {
+        content: "";
+        position: absolute;
+        inset: auto -10% -30% auto;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(212, 175, 55, 0.22),
+          transparent 68%
+        );
+      }
+
+      .promo-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .promo-content h2 {
+        font-size: clamp(30px, 4vw, 52px);
+        line-height: 1.08;
+        margin-bottom: 12px;
+      }
+
+      .promo-content p {
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.88);
+        margin-bottom: 28px;
+      }
+
+      .promo-content .btn-primary {
+        background: var(--white);
+        color: var(--primary-dark);
+      }
+
+      .promo-content .btn-primary:hover {
+        transform: translateY(-2px);
+        background: #fff9e8;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+
+      .gallery-card {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        aspect-ratio: 4 / 3;
+        background: #eee;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .gallery-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+      }
+
+      .gallery-card:hover img {
+        transform: scale(1.04);
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .review-card {
+        background: rgba(255, 255, 255, 0.88);
+        padding: 26px;
+        border-radius: 24px;
+        box-shadow: var(--shadow-soft);
+        border: 1px solid rgba(92, 64, 51, 0.07);
+      }
+
+      .stars {
+        color: var(--accent);
+        margin-bottom: 14px;
+        letter-spacing: 2px;
+      }
+
+      .review-text {
+        font-style: italic;
+        color: var(--text-muted);
+        margin-bottom: 20px;
+        font-size: 15px;
+      }
+
+      .client-info {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .client-info img {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid rgba(212, 175, 55, 0.2);
+      }
+
+      .client-name h4 {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+
+      .client-name p {
+        font-size: 13px;
+        color: var(--text-muted);
+      }
+
+      .contact-section {
+        background: linear-gradient(
+          180deg,
+          rgba(247, 242, 234, 0.98),
+          rgba(253, 251, 247, 0.98)
+        );
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 36px;
+        align-items: start;
+      }
+
+      .contact-info {
+        padding: 8px 0;
+      }
+
+      .contact-info h3 {
+        font-size: clamp(24px, 2.4vw, 34px);
+        color: var(--primary-dark);
+        margin-bottom: 16px;
+      }
+
+      .contact-info p {
+        color: var(--text-muted);
+      }
+
+      .contact-details {
+        list-style: none;
+        margin: 28px 0 0;
+        display: grid;
+        gap: 14px;
+      }
+
+      .contact-details li {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        padding: 18px 18px 18px 16px;
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.86);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .contact-details i {
+        font-size: 18px;
+        color: var(--primary-light);
+        width: 24px;
+        margin-top: 3px;
+        flex: 0 0 24px;
+      }
+
+      .contact-form {
+        background: rgba(255, 255, 255, 0.92);
+        padding: 30px;
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        border: 1px solid rgba(92, 64, 51, 0.06);
+      }
+
+      .contact-form h3 {
+        margin-bottom: 20px;
+        font-size: 20px;
+        color: var(--primary-dark);
+      }
+
+      .form-group {
+        margin-bottom: 16px;
+      }
+
+      .form-control {
+        width: 100%;
+        padding: 14px 16px;
+        border: 1px solid #e7dfd4;
+        background-color: #fbf8f4;
+        border-radius: 16px;
+        font-size: 15px;
+        outline: none;
+        transition: var(--transition);
+      }
+
+      .form-control:focus {
+        border-color: rgba(92, 64, 51, 0.45);
+        box-shadow: 0 0 0 4px rgba(92, 64, 51, 0.08);
+        background: var(--white);
+      }
+
+      textarea.form-control {
+        height: 132px;
+        resize: vertical;
+      }
+
+      footer {
+        background: var(--primary-dark);
+        color: rgba(255, 255, 255, 0.76);
+        padding: 28px 0;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      .floating-buttons {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .float-btn {
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        font-size: 22px;
+        box-shadow: 0 14px 28px rgba(0, 0, 0, 0.18);
+        text-decoration: none;
+        transition: var(--transition);
+        border: none;
+      }
+
+      .float-btn:hover {
+        transform: translateY(-3px) scale(1.04);
+      }
+
+      .float-zalo {
+        background: linear-gradient(135deg, #0068ff, #1c8cff);
+      }
+
+      .float-messenger {
+        background: linear-gradient(135deg, #006aff, #00a3ff);
+      }
+
+      .back-to-top {
+        background: linear-gradient(
+          135deg,
+          var(--primary),
+          var(--primary-light)
+        );
+        display: none;
+        cursor: pointer;
+      }
+
+      .back-to-top.show {
+        display: flex;
+      }
+
+      @media (max-width: 1100px) {
+        .gallery-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media (max-width: 992px) {
+        .about-grid,
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+
+        .advantages-grid,
+        .category-grid,
+        .reviews-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .gallery-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .hero-stats {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          min-height: auto;
+          padding: 132px 0 72px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .section {
+          padding: 68px 0;
+        }
+
+        .heading {
+          font-size: 28px;
+        }
+
+        .nav-menu {
+          position: fixed;
+          top: 0;
+          left: -100%;
+          width: min(82vw, 320px);
+          height: 100vh;
+          background: rgba(255, 255, 255, 0.98);
+          backdrop-filter: blur(18px);
+          flex-direction: column;
+          padding: 94px 26px 26px;
+          box-shadow: 10px 0 28px rgba(0, 0, 0, 0.08);
+          transition: left 0.28s ease;
+          align-items: flex-start;
+          gap: 18px;
+        }
+
+        .nav-menu.active {
+          left: 0;
+        }
+
+        .menu-toggle {
+          display: inline-flex;
+        }
+
+        .advantages-grid,
+        .category-grid,
+        .reviews-grid,
+        .gallery-grid,
+        .feature-list {
+          grid-template-columns: 1fr;
+        }
+
+        .about-visual {
+          grid-template-columns: 1fr;
+        }
+
+        .about-visual img:first-child {
+          grid-column: auto;
+        }
+
+        .hero h1 {
+          font-size: 36px;
+        }
+
+        .hero-actions {
+          flex-direction: column;
+        }
+
+        .btn {
+          width: 100%;
+        }
+
+        .floating-buttons {
+          bottom: 18px;
+          right: 18px;
+        }
+
+        .float-btn {
+          width: 46px;
+          height: 46px;
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="header">
+      <div class="container nav-container">
+        <a href="#" class="logo">TUẤN DŨNG<span>.SOFA</span></a>
+        <div class="menu-toggle" id="mobile-menu-btn" aria-label="Mở menu">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#" class="nav-link">Trang chủ</a></li>
+          <li><a href="#about" class="nav-link">Giới thiệu</a></li>
+          <li><a href="#gallery" class="nav-link">Ảnh xưởng</a></li>
+          <li><a href="#categories" class="nav-link">Danh mục</a></li>
+          <li><a href="#reviews" class="nav-link">Đánh giá</a></li>
+          <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-kicker">
+          <i class="fa-solid fa-crown"></i> Sofa gỗ cao cấp, giá gốc tại xưởng
+        </div>
+        <h1>Sofa Cao Cấp Cho Không Gian Sống Đẳng Cấp</h1>
+        <p>
+          Thiết kế bề thế, hoàn thiện tinh xảo, chất gỗ dày dặn và đệm da nỉ êm
+          bền. Mỗi bộ sofa là một điểm nhấn giúp phòng khách nổi bật ngay từ cái
+          nhìn đầu tiên.
+        </p>
+        <div class="hero-actions">
+          <a href="#categories" class="btn btn-primary"
+            ><i class="fa-solid fa-layer-group"></i> Xem bộ sưu tập</a
+          >
+          <a href="#contact" class="btn btn-secondary"
+            ><i class="fa-solid fa-phone"></i> Nhận tư vấn miễn phí</a
+          >
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong>+150km</strong><span>Hỗ trợ giao lắp tận nơi</span>
+          </div>
+          <div class="stat-card">
+            <strong>5 năm</strong><span>Bảo hành chất gỗ, bề mặt đệm</span>
+          </div>
+          <div class="stat-card">
+            <strong>Giá xưởng</strong><span>Không qua trung gian</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual">
+            <img
+              src="Picture/1780642775807_2077238621234645374_2077238621234645374_3f918ee34544791c2c153cbc0b02bff1.jpg"
+              alt="Sofa Tuấn Dũng tại xưởng"
+            />
+            <img
+              src="Picture/z7903441161879_b63e83a1a20428c61cbbd0880c09a9ca.jpg"
+              alt="Bộ sofa Tuấn Dũng ngoài trời"
+            />
+            <img
+              src="Picture/z7903441185810_a5ee3106d3223d90c9930d10c3b366f7.jpg"
+              alt="Bộ sofa góc Tuấn Dũng"
+            />
+          </div>
+          <div class="about-text">
+            <span class="badge">Về thương hiệu</span>
+            <h2>Kiến tạo không gian sống đẳng cấp, bền đẹp theo thời gian</h2>
+            <p>
+              Với nhiều năm kinh nghiệm sản xuất tại làng nghề truyền thống Đông
+              Anh, Tuấn Dũng - Sofa Cao Cấp tự hào mang đến những sản phẩm tận
+              gốc xưởng, không qua trung gian, đáp ứng tiêu chuẩn khắt khe về
+              thẩm mỹ và độ bền.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <i class="fa-solid fa-couch"></i>
+                <div>
+                  <strong>Khung gỗ tự nhiên</strong
+                  ><span>Chắc chắn, chịu lực tốt, dùng lâu bền.</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-ruler-combined"></i>
+                <div>
+                  <strong>Kê đo theo không gian</strong
+                  ><span>Tư vấn kích thước phù hợp phòng khách.</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div>
+                  <strong>Giao lắp tận nơi</strong
+                  ><span>Hỗ trợ nhanh trong bán kính lớn.</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                  <strong>Bảo hành rõ ràng</strong
+                  ><span>Yên tâm dùng lâu, dễ bảo trì.</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary"
+              ><i class="fa-solid fa-file-signature"></i> Liên hệ đặt hàng</a
+            >
+          </div>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="adv-card">
+            <i class="fa-solid fa-couch"></i>
+            <h3>Chất liệu cao cấp</h3>
+            <p>
+              Khung gỗ tự nhiên nguyên khối, đệm da nỉ êm và form ghế giữ dáng
+              tốt theo thời gian.
+            </p>
+          </div>
+          <div class="adv-card">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <h3>Thiết kế sang trọng</h3>
+            <p>
+              Đón đầu xu hướng với các mẫu sofa chân bệ, bo cong tinh tế, hợp
+              nhà phố và biệt thự.
+            </p>
+          </div>
+          <div class="adv-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Bảo hành 5 năm</h3>
+            <p>
+              Cam kết bảo hành chất gỗ và bề mặt đệm da nỉ lên tới 5 năm theo
+              điều kiện xưởng.
+            </p>
+          </div>
+          <div class="adv-card">
+            <i class="fa-solid fa-comments"></i>
+            <h3>Miễn phí tư vấn</h3>
+            <p>
+              Khảo sát, đo đạc và lên phương án kê chuẩn phong thủy miễn phí cho
+              khách hàng.
+            </p>
+          </div>
+          <div class="adv-card">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Miễn phí ship 150km</h3>
+            <p>
+              Hỗ trợ vận chuyển tận nhà và lắp đặt chuyên nghiệp trong bán kính
+              đến 150km.
+            </p>
+          </div>
+          <div class="adv-card">
+            <i class="fa-solid fa-warehouse"></i>
+            <h3>Giá gốc tại xưởng</h3>
+            <p>
+              Sản xuất trực tiếp tại xưởng làng nghề, mang lại mức giá tốt và
+              chủ động tiến độ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="container text-center">
+        <span class="badge">Bộ sưu tập</span>
+        <h2 class="heading">Danh mục sản phẩm nổi bật</h2>
+        <p class="subheading">
+          Đa dạng mẫu mã từ sofa gỗ hiện đại đến bàn trà, kệ tivi đồng bộ, phù
+          hợp nhiều kiểu không gian nhà ở và showroom.
+        </p>
+
+        <div class="category-grid">
+          <div class="category-card">
+            <img
+              src="Picture/z7903441846511_4b7443291808ab9db1b2cda9c07bb5fc.jpg"
+              alt="Sofa da cao cấp"
+            />
+            <div class="category-overlay">
+              <h3>Sofa da cao cấp</h3>
+              <p>Bề thế, sang trọng, dễ phối nội thất.</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="Picture/z7903441161879_b63e83a1a20428c61cbbd0880c09a9ca.jpg"
+              alt="Sofa gỗ hiện đại"
+            />
+            <div class="category-overlay">
+              <h3>Sofa gỗ hiện đại</h3>
+              <p>Thiết kế mạnh mẽ, phù hợp nhà phố.</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="Picture/1780642776192_2077238621234645374_2077238621234645374_c4e884c0b6ea26b57851ea910427979b.jpg"
+              alt="Sofa góc chữ L"
+            />
+            <div class="category-overlay">
+              <h3>Sofa góc chữ L</h3>
+              <p>Tối ưu diện tích, nhiều chỗ ngồi.</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="Picture/1780642775807_2077238621234645374_2077238621234645374_3f918ee34544791c2c153cbc0b02bff1.jpg"
+              alt="Sofa chung cư"
+            />
+            <div class="category-overlay">
+              <h3>Sofa chung cư</h3>
+              <p>Gọn gàng, tinh tế, dễ bố trí.</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="Picture/1780642775856_2077238621234645374_2077238621234645374_da6c0721f0e6ba0b8ae22a0c2030f9cd.jpg"
+              alt="Bàn trà cao cấp"
+            />
+            <div class="category-overlay">
+              <h3>Bàn trà cao cấp</h3>
+              <p>Điểm nhấn đồng bộ cho phòng khách.</p>
+            </div>
+          </div>
+          <div class="category-card">
+            <img
+              src="Picture/1780642776160_2077238621234645374_2077238621234645374_7ff03a8ae64f4b4314947ee658cd0e4e.jpg"
+              alt="Bộ bàn ăn nội thất gỗ"
+            />
+            <div class="category-overlay">
+              <h3>Bộ bàn ăn / kệ gỗ</h3>
+              <p>Đa dạng xưởng, hoàn thiện theo yêu cầu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container text-center">
+        <span class="badge">Ảnh xưởng</span>
+        <h2 class="heading">Hình ảnh thực tế tại xưởng và công trình</h2>
+        <p class="subheading">
+          Một vài góc chụp thực tế để bạn xem form ghế, chất hoàn thiện và kiểu
+          bài trí trước khi đặt hàng.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img
+              src="Picture/1780642775807_2077238621234645374_2077238621234645374_3f918ee34544791c2c153cbc0b02bff1.jpg"
+              alt="Bộ sofa ngoài trời"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/z7903441161879_b63e83a1a20428c61cbbd0880c09a9ca.jpg"
+              alt="Bộ sofa ngoài trời khác"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/z7903441185810_a5ee3106d3223d90c9930d10c3b366f7.jpg"
+              alt="Bộ sofa sân vườn"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/z7903441846511_4b7443291808ab9db1b2cda9c07bb5fc.jpg"
+              alt="Bộ sofa trong nhà"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/1780642776221_2077238621234645374_2077238621234645374_bc970c04b9acb5bfc2967a54b6974ec0.jpg"
+              alt="Xưởng sản xuất gỗ"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/1780642776206_2077238621234645374_2077238621234645374_4b7443291808ab9db1b2cda9c07bb5fc.jpg"
+              alt="Nội thất gỗ đang hoàn thiện"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/1780642775988_2077238621234645374_2077238621234645374_27c2b7b2cf39cde37d8dd0ddfe35ebaf.jpg"
+              alt="Bộ ghế gỗ tại xưởng"
+            />
+          </div>
+          <div class="gallery-card">
+            <img
+              src="Picture/1780642776039_2077238621234645374_2077238621234645374_d174914d284ab9e16545eabaa9d47eb7.jpg"
+              alt="Sản phẩm gỗ thành phẩm"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+      <div class="container promo-content">
+        <h2>Ưu đãi lớn nhất tháng: giảm ngay 10%</h2>
+        <p>
+          Áp dụng khi đặt trọn bộ combo sofa + bàn trà + kệ tivi đồng bộ ngay
+          hôm nay.
+        </p>
+        <a href="#contact" class="btn btn-primary"
+          ><i class="fa-solid fa-gift"></i> Nhận ưu đãi ngay</a
+        >
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container text-center">
+        <span class="badge">Đánh giá thực tế</span>
+        <h2 class="heading">Khách hàng nói về Tuấn Dũng</h2>
+        <p class="subheading">
+          Sự hài lòng của khách hàng là minh chứng rõ ràng nhất cho chất lượng
+          sản phẩm của xưởng chúng tôi.
+        </p>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              "Sofa đóng tại xưởng gỗ rất dày dặn, nước sơn mịn bóng, nhìn cực
+              sang. Giao tận nhà lắp đặt nhiệt tình và rất đúng hẹn."
+            </p>
+            <div class="client-info">
+              <img
+                src="Picture/z7903441185810_a5ee3106d3223d90c9930d10c3b366f7.jpg"
+                alt="Khách hàng 1"
+              />
+              <div class="client-name">
+                <h4>Anh Hoàng Hải</h4>
+                <p>Hà Nội</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              "Biết thế đặt cả kệ tivi đồng bộ ở xưởng từ đầu. Bộ sofa kê vào
+              phòng khách nhìn bề thế hơn hẳn, ai đến cũng khen."
+            </p>
+            <div class="client-info">
+              <img
+                src="Picture/z7903441846511_4b7443291808ab9db1b2cda9c07bb5fc.jpg"
+                alt="Khách hàng 2"
+              />
+              <div class="client-name">
+                <h4>Chú Minh</h4>
+                <p>Bắc Ninh</p>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              "Giá gốc tại xưởng tiết kiệm hơn nhiều so với showroom. Tư vấn
+              kích thước và phối màu rất chu đáo, dễ quyết định."
+            </p>
+            <div class="client-info">
+              <img
+                src="Picture/1780642775807_2077238621234645374_2077238621234645374_3f918ee34544791c2c153cbc0b02bff1.jpg"
+                alt="Khách hàng 3"
+              />
+              <div class="client-name">
+                <h4>Chị Thu Hương</h4>
+                <p>Hải Phòng</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="badge">Liên hệ</span>
+            <h3>Kết nối với xưởng Tuấn Dũng</h3>
+            <p>
+              Gửi kích thước phòng khách của bạn, đội ngũ kỹ thuật sẽ lên phương
+              án kê tối ưu nhất, vừa vặn không gian nhà bạn và đảm bảo tính thẩm
+              mỹ.
+            </p>
+            <ul class="contact-details">
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <strong>0329301262</strong><br /><span
+                    style="color: var(--text-muted)"
+                    >Hotline / Zalo</span
+                  >
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <strong>dp2110044@gmail.com</strong><br /><span
+                    style="color: var(--text-muted)"
+                    >Email liên hệ</span
+                  >
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong
+                    >Làng nghề Thôn Châu Phong, Xã Liên Hà, Huyện Đông Anh, Hà
+                    Nội</strong
+                  >
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form">
+            <h3>Đăng ký tư vấn & báo giá xưởng</h3>
+            <form id="leadForm">
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Họ và tên của bạn"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="tel"
+                  class="form-control"
+                  placeholder="Số điện thoại (Zalo)"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Diện tích / kích thước phòng khách (nếu có)"
+                />
+              </div>
+              <div class="form-group">
+                <textarea
+                  class="form-control"
+                  placeholder="Ghi chú yêu cầu của bạn (mẫu chân thuyền, chân bệ, màu da...)"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%">
+                <i class="fa-solid fa-paper-plane"></i> Gửi yêu cầu cho xưởng
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2026 Tuấn Dũng - Sofa Cao Cấp. Bản quyền thuộc về thương hiệu
+          nội thất Tuấn Dũng.
+        </p>
+      </div>
+    </footer>
+
+    <div class="floating-buttons">
+      <a
+        href="https://zalo.me/0329301262"
+        target="_blank"
+        rel="noreferrer"
+        class="float-btn float-zalo"
+        title="Chat Zalo"
+        ><i class="fa-solid fa-phone"></i
+      ></a>
+      <a
+        href="https://www.facebook.com/profile.php?id=61590488916993"
+        target="_blank"
+        rel="noreferrer"
+        class="float-btn float-messenger"
+        title="Xem Fanpage Facebook"
+        ><i class="fa-brands fa-facebook-messenger"></i
+      ></a>
+      <button
+        type="button"
+        class="float-btn back-to-top"
+        id="backToTop"
+        aria-label="Lên đầu trang"
+      >
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </div>
+
+    <script>
+      const header = document.getElementById("header");
+      const backToTopBtn = document.getElementById("backToTop");
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const navMenu = document.getElementById("nav-menu");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          header.classList.add("sticky");
+          backToTopBtn.classList.add("show");
+        } else {
+          header.classList.remove("sticky");
+          backToTopBtn.classList.remove("show");
+        }
+      });
+
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      menuBtn.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+        const icon = menuBtn.querySelector("i");
+        if (navMenu.classList.contains("active")) {
+          icon.classList.replace("fa-bars", "fa-xmark");
+        } else {
+          icon.classList.replace("fa-xmark", "fa-bars");
+        }
+      });
+
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("active");
+          menuBtn.querySelector("i").classList.replace("fa-xmark", "fa-bars");
+        });
+      });
+
+      document.getElementById("leadForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert(
+          "Cảm ơn anh/chị! Kỹ thuật viên của xưởng Tuấn Dũng đã nhận thông tin và sẽ gọi điện báo giá ưu đãi 10% ngay ạ!",
+        );
+        e.target.reset();
+      });
+    </script>
+  </body>
+</html>
